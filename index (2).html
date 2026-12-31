@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#05060e">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="حساباتي">
+<title>لوحة حساباتي · فريد</title>
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(1100px 620px at 82% -12%, rgba(124,92,255,.30), transparent 62%),
+      radial-gradient(900px 520px at 6% 6%, rgba(34,211,238,.13), transparent 62%),
+      radial-gradient(760px 760px at 50% 118%, rgba(236,72,153,.11), transparent 62%),
+      #05060e;
+    background-attachment:fixed;
+    color:#eef0fb;
+    font-family:-apple-system,BlinkMacSystemFont,"SF Arabic","Geeza Pro","Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;
+    font-size:16px;line-height:1.65;
+    min-height:100vh;
+    padding:0 0 44px;
+    -webkit-text-size-adjust:100%;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background-image:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22700%22%20height%3D%22700%22%20viewBox%3D%220%200%20700%20700%22%3E%3Ccircle%20cx%3D%22226.7%22%20cy%3D%22105.6%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.28%22/%3E%3Ccircle%20cx%3D%22574.9%22%20cy%3D%2265.9%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.29%22/%3E%3Ccircle%20cx%3D%22355.2%22%20cy%3D%2226.2%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.54%22/%3E%3Ccircle%20cx%3D%22168.5%22%20cy%3D%22385.7%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.83%22/%3E%3Ccircle%20cx%3D%2286.7%22%20cy%3D%22156.3%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.66%22/%3E%3Ccircle%20cx%3D%2243.3%22%20cy%3D%22409.9%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.93%22/%3E%3Ccircle%20cx%3D%2232.6%22%20cy%3D%22600.9%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.54%22/%3E%3Ccircle%20cx%3D%22378.5%22%20cy%3D%22399.6%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.82%22/%3E%3Ccircle%20cx%3D%22126.5%22%20cy%3D%22407.1%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.38%22/%3E%3Ccircle%20cx%3D%2268.2%22%20cy%3D%22498.5%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.29%22/%3E%3Ccircle%20cx%3D%22144.2%22%20cy%3D%22476.3%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.79%22/%3E%3Ccircle%20cx%3D%22325.9%22%20cy%3D%22646.4%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.46%22/%3E%3Ccircle%20cx%3D%22556.1%22%20cy%3D%22489.3%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.31%22/%3E%3Ccircle%20cx%3D%22210.2%22%20cy%3D%22346.6%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.76%22/%3E%3Ccircle%20cx%3D%22201.6%22%20cy%3D%22686.1%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.61%22/%3E%3Ccircle%20cx%3D%22115.5%22%20cy%3D%22239.4%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.55%22/%3E%3Ccircle%20cx%3D%22673.4%22%20cy%3D%2254.3%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.65%22/%3E%3Ccircle%20cx%3D%22612.8%22%20cy%3D%22219.6%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.5%22/%3E%3Ccircle%20cx%3D%22347.7%22%20cy%3D%22557.8%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.84%22/%3E%3Ccircle%20cx%3D%22661.3%22%20cy%3D%22331.9%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.3%22/%3E%3Ccircle%20cx%3D%22511.8%22%20cy%3D%22216.7%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.95%22/%3E%3Ccircle%20cx%3D%22575.3%22%20cy%3D%22199.2%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.87%22/%3E%3Ccircle%20cx%3D%22242.9%22%20cy%3D%22658.5%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.37%22/%3E%3Ccircle%20cx%3D%2282.0%22%20cy%3D%2241.3%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.45%22/%3E%3Ccircle%20cx%3D%22516.9%22%20cy%3D%22278.5%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.6%22/%3E%3Ccircle%20cx%3D%22116.5%22%20cy%3D%22281.2%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.87%22/%3E%3Ccircle%20cx%3D%22573.5%22%20cy%3D%22604.8%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.74%22/%3E%3Ccircle%20cx%3D%22690.5%22%20cy%3D%22477.9%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.92%22/%3E%3Ccircle%20cx%3D%22105.6%22%20cy%3D%22123.4%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.71%22/%3E%3Ccircle%20cx%3D%228.4%22%20cy%3D%22581.8%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.43%22/%3E%3Ccircle%20cx%3D%222.9%22%20cy%3D%22293.3%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.68%22/%3E%3Ccircle%20cx%3D%22223.0%22%20cy%3D%2287.8%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.61%22/%3E%3Ccircle%20cx%3D%22432.3%22%20cy%3D%22473.3%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.57%22/%3E%3Ccircle%20cx%3D%22609.7%22%20cy%3D%22666.3%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.81%22/%3E%3Ccircle%20cx%3D%22274.7%22%20cy%3D%22279.3%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.59%22/%3E%3Ccircle%20cx%3D%22280.3%22%20cy%3D%22133.4%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.56%22/%3E%3Ccircle%20cx%3D%2276.9%22%20cy%3D%22420.5%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.25%22/%3E%3Ccircle%20cx%3D%22105.9%22%20cy%3D%2271.0%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.68%22/%3E%3Ccircle%20cx%3D%2249.2%22%20cy%3D%22145.6%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.35%22/%3E%3Ccircle%20cx%3D%22176.6%22%20cy%3D%22243.2%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.58%22/%3E%3Ccircle%20cx%3D%2280.7%22%20cy%3D%22341.6%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.59%22/%3E%3Ccircle%20cx%3D%22218.3%22%20cy%3D%22100.9%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.49%22/%3E%3Ccircle%20cx%3D%22185.3%22%20cy%3D%22580.2%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.61%22/%3E%3Ccircle%20cx%3D%22143.7%22%20cy%3D%22666.4%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.35%22/%3E%3Ccircle%20cx%3D%22380.2%22%20cy%3D%2218.9%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.46%22/%3E%3Ccircle%20cx%3D%22450.0%22%20cy%3D%2263.7%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.43%22/%3E%3Ccircle%20cx%3D%22256.7%22%20cy%3D%22116.9%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.41%22/%3E%3Ccircle%20cx%3D%22379.1%22%20cy%3D%22351.9%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.41%22/%3E%3Ccircle%20cx%3D%22568.1%22%20cy%3D%22689.4%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.39%22/%3E%3Ccircle%20cx%3D%22167.6%22%20cy%3D%22280.5%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.41%22/%3E%3Ccircle%20cx%3D%22362.3%22%20cy%3D%22248.9%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.94%22/%3E%3Ccircle%20cx%3D%22553.1%22%20cy%3D%22330.6%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.73%22/%3E%3Ccircle%20cx%3D%22669.6%22%20cy%3D%22313.1%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.94%22/%3E%3Ccircle%20cx%3D%22668.5%22%20cy%3D%22255.2%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.32%22/%3E%3Ccircle%20cx%3D%22329.1%22%20cy%3D%22236.4%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.69%22/%3E%3Ccircle%20cx%3D%22630.2%22%20cy%3D%22588.3%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.89%22/%3E%3Ccircle%20cx%3D%22240.8%22%20cy%3D%22450.2%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.71%22/%3E%3Ccircle%20cx%3D%22636.8%22%20cy%3D%22547.6%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.39%22/%3E%3Ccircle%20cx%3D%22622.3%22%20cy%3D%22303.7%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22/%3E%3Ccircle%20cx%3D%22560.6%22%20cy%3D%22680.2%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.57%22/%3E%3Ccircle%20cx%3D%22520.3%22%20cy%3D%2259.4%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.37%22/%3E%3Ccircle%20cx%3D%2288.9%22%20cy%3D%22105.8%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.81%22/%3E%3Ccircle%20cx%3D%22102.3%22%20cy%3D%22578.6%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.71%22/%3E%3Ccircle%20cx%3D%22245.3%22%20cy%3D%22384.1%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.26%22/%3E%3Ccircle%20cx%3D%22559.5%22%20cy%3D%22508.5%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.62%22/%3E%3Ccircle%20cx%3D%22653.5%22%20cy%3D%22303.7%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.39%22/%3E%3Ccircle%20cx%3D%22611.7%22%20cy%3D%2219.6%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.46%22/%3E%3Ccircle%20cx%3D%22168.4%22%20cy%3D%22410.5%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.63%22/%3E%3Ccircle%20cx%3D%22583.9%22%20cy%3D%2242.6%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.5%22/%3E%3Ccircle%20cx%3D%22320.7%22%20cy%3D%22408.3%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.54%22/%3E%3Ccircle%20cx%3D%22642.4%22%20cy%3D%22351.2%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.36%22/%3E%3Ccircle%20cx%3D%22357.4%22%20cy%3D%22611.0%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.38%22/%3E%3Ccircle%20cx%3D%222.8%22%20cy%3D%22559.4%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.35%22/%3E%3Ccircle%20cx%3D%22433.4%22%20cy%3D%2284.2%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22/%3E%3Ccircle%20cx%3D%22362.8%22%20cy%3D%22388.8%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.79%22/%3E%3Ccircle%20cx%3D%22618.3%22%20cy%3D%2239.8%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.44%22/%3E%3Ccircle%20cx%3D%22540.6%22%20cy%3D%22355.4%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.27%22/%3E%3Ccircle%20cx%3D%22625.8%22%20cy%3D%2244.4%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.68%22/%3E%3Ccircle%20cx%3D%22353.9%22%20cy%3D%22358.5%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.44%22/%3E%3Ccircle%20cx%3D%22355.7%22%20cy%3D%22565.2%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.91%22/%3E%3Ccircle%20cx%3D%22489.5%22%20cy%3D%22613.6%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.9%22/%3E%3Ccircle%20cx%3D%22624.9%22%20cy%3D%22141.8%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.35%22/%3E%3Ccircle%20cx%3D%2285.1%22%20cy%3D%22309.5%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.72%22/%3E%3Ccircle%20cx%3D%22299.8%22%20cy%3D%22148.9%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.8%22/%3E%3Ccircle%20cx%3D%22627.9%22%20cy%3D%22108.1%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.7%22/%3E%3Ccircle%20cx%3D%22256.3%22%20cy%3D%22177.2%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.93%22/%3E%3Ccircle%20cx%3D%22153.7%22%20cy%3D%22666.8%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.87%22/%3E%3Ccircle%20cx%3D%22114.0%22%20cy%3D%22467.5%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.36%22/%3E%3Ccircle%20cx%3D%22302.1%22%20cy%3D%22360.9%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.54%22/%3E%3Ccircle%20cx%3D%22249.6%22%20cy%3D%2264.5%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.26%22/%3E%3Ccircle%20cx%3D%22387.8%22%20cy%3D%22308.3%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.52%22/%3E%3Ccircle%20cx%3D%22362.2%22%20cy%3D%22206.8%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.33%22/%3E%3Ccircle%20cx%3D%22643.0%22%20cy%3D%22160.0%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.31%22/%3E%3Ccircle%20cx%3D%22190.3%22%20cy%3D%22634.1%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.44%22/%3E%3Ccircle%20cx%3D%2290.7%22%20cy%3D%22295.6%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.82%22/%3E%3Ccircle%20cx%3D%22181.0%22%20cy%3D%22104.6%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.65%22/%3E%3Ccircle%20cx%3D%22490.3%22%20cy%3D%2262.6%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.81%22/%3E%3Ccircle%20cx%3D%22128.3%22%20cy%3D%22626.7%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.91%22/%3E%3Ccircle%20cx%3D%22444.1%22%20cy%3D%22561.1%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.68%22/%3E%3Ccircle%20cx%3D%22155.7%22%20cy%3D%22185.1%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.57%22/%3E%3Ccircle%20cx%3D%22237.4%22%20cy%3D%22387.1%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.69%22/%3E%3Ccircle%20cx%3D%2230.2%22%20cy%3D%22496.7%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.93%22/%3E%3Ccircle%20cx%3D%22183.3%22%20cy%3D%22126.8%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.69%22/%3E%3Ccircle%20cx%3D%22371.8%22%20cy%3D%22144.1%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.6%22/%3E%3Ccircle%20cx%3D%22124.5%22%20cy%3D%22242.9%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.95%22/%3E%3Ccircle%20cx%3D%2225.9%22%20cy%3D%2212.9%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.64%22/%3E%3Ccircle%20cx%3D%22132.6%22%20cy%3D%22332.3%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.32%22/%3E%3Ccircle%20cx%3D%22573.2%22%20cy%3D%22302.5%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.63%22/%3E%3Ccircle%20cx%3D%22622.1%22%20cy%3D%22679.2%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.73%22/%3E%3Ccircle%20cx%3D%22687.7%22%20cy%3D%22239.9%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.87%22/%3E%3Ccircle%20cx%3D%22510.2%22%20cy%3D%2297.8%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.94%22/%3E%3Ccircle%20cx%3D%22585.9%22%20cy%3D%2210.0%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.77%22/%3E%3Ccircle%20cx%3D%22178.9%22%20cy%3D%22114.3%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.72%22/%3E%3Ccircle%20cx%3D%22266.6%22%20cy%3D%22354.2%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.67%22/%3E%3Ccircle%20cx%3D%22484.9%22%20cy%3D%2231.7%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.36%22/%3E%3Ccircle%20cx%3D%22312.1%22%20cy%3D%22184.3%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.93%22/%3E%3Ccircle%20cx%3D%22383.0%22%20cy%3D%22171.1%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.4%22/%3E%3Ccircle%20cx%3D%22128.1%22%20cy%3D%22234.7%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.58%22/%3E%3Ccircle%20cx%3D%22351.9%22%20cy%3D%22140.7%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.79%22/%3E%3Ccircle%20cx%3D%2263.6%22%20cy%3D%22571.9%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.53%22/%3E%3Ccircle%20cx%3D%2229.2%22%20cy%3D%2215.7%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.69%22/%3E%3Ccircle%20cx%3D%2259.1%22%20cy%3D%22670.3%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.78%22/%3E%3Ccircle%20cx%3D%22460.3%22%20cy%3D%22501.2%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.52%22/%3E%3Ccircle%20cx%3D%22228.3%22%20cy%3D%22689.3%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.45%22/%3E%3Ccircle%20cx%3D%22433.1%22%20cy%3D%22101.3%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.83%22/%3E%3Ccircle%20cx%3D%22624.4%22%20cy%3D%22439.1%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.74%22/%3E%3Ccircle%20cx%3D%22353.9%22%20cy%3D%22636.9%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.6%22/%3E%3Ccircle%20cx%3D%22584.5%22%20cy%3D%22563.3%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.73%22/%3E%3Ccircle%20cx%3D%22558.6%22%20cy%3D%22497.8%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.7%22/%3E%3Ccircle%20cx%3D%2259.6%22%20cy%3D%2229.3%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.5%22/%3E%3Ccircle%20cx%3D%2273.4%22%20cy%3D%22585.1%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.29%22/%3E%3Ccircle%20cx%3D%2213.2%22%20cy%3D%22372.0%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.59%22/%3E%3Ccircle%20cx%3D%222.3%22%20cy%3D%22558.4%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.9%22/%3E%3Ccircle%20cx%3D%22628.5%22%20cy%3D%2264.4%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.3%22/%3E%3Ccircle%20cx%3D%22515.8%22%20cy%3D%22176.5%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.84%22/%3E%3Ccircle%20cx%3D%22164.3%22%20cy%3D%22529.5%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.77%22/%3E%3Ccircle%20cx%3D%22683.0%22%20cy%3D%22345.8%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.3%22/%3E%3Ccircle%20cx%3D%22637.3%22%20cy%3D%22201.1%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.68%22/%3E%3Ccircle%20cx%3D%22449.9%22%20cy%3D%2254.2%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.48%22/%3E%3Ccircle%20cx%3D%22456.1%22%20cy%3D%22485.0%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.65%22/%3E%3Ccircle%20cx%3D%228.7%22%20cy%3D%2242.5%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.93%22/%3E%3Ccircle%20cx%3D%2269.7%22%20cy%3D%22152.4%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.45%22/%3E%3Ccircle%20cx%3D%22361.6%22%20cy%3D%22325.3%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.79%22/%3E%3Ccircle%20cx%3D%22695.3%22%20cy%3D%22384.4%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.93%22/%3E%3Ccircle%20cx%3D%22655.4%22%20cy%3D%2212.3%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.3%22/%3E%3Ccircle%20cx%3D%22354.6%22%20cy%3D%22696.2%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.52%22/%3E%3Ccircle%20cx%3D%22641.6%22%20cy%3D%22651.4%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.66%22/%3E%3Ccircle%20cx%3D%2299.2%22%20cy%3D%22366.8%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.34%22/%3E%3Ccircle%20cx%3D%22574.2%22%20cy%3D%22356.1%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.74%22/%3E%3Ccircle%20cx%3D%22162.0%22%20cy%3D%22628.4%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.53%22/%3E%3Ccircle%20cx%3D%22111.3%22%20cy%3D%22665.0%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.57%22/%3E%3Ccircle%20cx%3D%22211.4%22%20cy%3D%2298.5%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.51%22/%3E%3Ccircle%20cx%3D%2284.6%22%20cy%3D%22231.9%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.78%22/%3E%3Ccircle%20cx%3D%22587.4%22%20cy%3D%2284.0%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.75%22/%3E%3Ccircle%20cx%3D%22631.1%22%20cy%3D%22202.9%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.3%22/%3E%3Ccircle%20cx%3D%22273.1%22%20cy%3D%22609.0%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.5%22/%3E%3Ccircle%20cx%3D%22299.6%22%20cy%3D%22192.6%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.45%22/%3E%3Ccircle%20cx%3D%2236.1%22%20cy%3D%22463.4%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.9%22/%3E%3Ccircle%20cx%3D%22174.5%22%20cy%3D%22186.0%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.47%22/%3E%3Ccircle%20cx%3D%22541.2%22%20cy%3D%22549.6%22%20r%3D%220.9%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.87%22/%3E%3Ccircle%20cx%3D%22568.4%22%20cy%3D%22441.6%22%20r%3D%221.0%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.63%22/%3E%3Ccircle%20cx%3D%22503.7%22%20cy%3D%2234.6%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.54%22/%3E%3Ccircle%20cx%3D%22430.4%22%20cy%3D%2297.0%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.45%22/%3E%3Ccircle%20cx%3D%2234.3%22%20cy%3D%22648.7%22%20r%3D%220.7%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.37%22/%3E%3Ccircle%20cx%3D%22290.4%22%20cy%3D%22197.2%22%20r%3D%220.8%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.77%22/%3E%3Ccircle%20cx%3D%22683.4%22%20cy%3D%22182.1%22%20r%3D%221.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.42%22/%3E%3Ccircle%20cx%3D%22338.2%22%20cy%3D%22468.2%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.37%22/%3E%3Ccircle%20cx%3D%22113.2%22%20cy%3D%22145.5%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.6%22/%3E%3Ccircle%20cx%3D%22154.0%22%20cy%3D%22634.4%22%20r%3D%221.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.56%22/%3E%3Ccircle%20cx%3D%2297.7%22%20cy%3D%22134.7%22%20r%3D%220.6%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.37%22/%3E%3C/svg%3E");
+    background-size:700px 700px;opacity:.55;
+  }
+  .wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:22px 14px 0}
+  header{text-align:center;padding:10px 4px 2px}
+  .kicker{font-size:12px;letter-spacing:.16em;color:#8f9ad6;text-transform:uppercase;margin:0 0 8px}
+  h1{font-size:26px;line-height:1.3;margin:0 0 6px;font-weight:800;
+      background:linear-gradient(100deg,#c9b6ff,#7ce8ff 55%,#ffd9a0);
+      -webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{margin:0;color:#a7add4;font-size:13.5px}
+  .srcbar{
+    display:inline-flex;align-items:center;gap:6px;margin:11px auto 0;
+    font-size:11.5px;color:#9aa0c4;background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.10);border-radius:20px;padding:3px 11px;
+  }
+  .srcbar .dot{width:7px;height:7px;border-radius:50%;background:#9aa0c4;flex:0 0 auto}
+  .srcbar.ok{color:#9ff5c9;border-color:rgba(78,227,154,.32);background:rgba(78,227,154,.09)}
+  .srcbar.ok .dot{background:#4ee39a;box-shadow:0 0 8px rgba(78,227,154,.8)}
+  .srcbar.off{color:#ffd98a;border-color:rgba(255,204,102,.32);background:rgba(255,204,102,.09)}
+  .srcbar.off .dot{background:#ffcc66;box-shadow:0 0 8px rgba(255,204,102,.7)}
+  .notice{
+    margin:16px 0 0;padding:12px 14px;border-radius:14px;
+    background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10);
+    border-right:3px solid #ffd9a0;
+    font-size:13.5px;color:#dfe2f4;line-height:1.7;
+  }
+  .notice b{color:#ffe6bd}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 4px}
+  .stat{
+    background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);
+    border-radius:13px;padding:9px 4px;text-align:center;
+  }
+  .stat b{display:block;font-size:19px;line-height:1.2;font-weight:800}
+  .stat span{font-size:10.5px;color:#9aa0c4;display:block;margin-top:1px}
+  .c-live-t{color:#4ee39a} .c-act-t{color:#ffcc66} .c-step-t{color:#8fb4ff}
+  .c-unk-t{color:#9aa0c4} .c-stop-t{color:#ff9d9d}
+  section{margin:26px 0 0}
+  .shead{display:flex;align-items:center;gap:9px;margin:0 0 3px}
+  .shead h2{
+    font-size:17.5px;margin:0;font-weight:800;color:#f3f4ff;
+    padding-right:11px;position:relative;
+  }
+  .shead h2::before{
+    content:"";position:absolute;right:0;top:3px;bottom:3px;width:3px;border-radius:3px;
+    background:linear-gradient(180deg,#8b6bff,#22d3ee);
+  }
+  .count{
+    font-size:11px;color:#b9bfe2;background:rgba(139,107,255,.18);
+    border:1px solid rgba(139,107,255,.35);border-radius:20px;padding:1px 8px;font-weight:700;
+  }
+  .ssub{margin:0 0 12px;padding-right:14px;font-size:12.5px;color:#8f95b8;line-height:1.6}
+  .card{
+    background:rgba(255,255,255,.055);
+    border:1px solid rgba(255,255,255,.11);
+    border-radius:18px;padding:14px;margin:0 0 11px;
+    box-shadow:0 10px 30px rgba(4,5,16,.45);
+    -webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);
+  }
+  .crumb{font-size:10.5px;color:#7d84a8;margin:0 0 5px;letter-spacing:.01em}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:5px}
+  .site{font-size:17.5px;margin:0;font-weight:800;color:#fff;letter-spacing:0}
+  .chip{
+    font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap;
+    border:1px solid transparent;
+  }
+  .c-live{background:rgba(78,227,154,.14);border-color:rgba(78,227,154,.42);color:#7dffbe}
+  .c-act{background:rgba(255,204,102,.14);border-color:rgba(255,204,102,.42);color:#ffd98a}
+  .c-step{background:rgba(143,180,255,.14);border-color:rgba(143,180,255,.42);color:#a9c6ff}
+  .c-unk{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.22);color:#b9bfe2}
+  .c-stop{background:rgba(255,110,110,.14);border-color:rgba(255,110,110,.42);color:#ff9d9d}
+  .pays{margin:0 0 11px;font-size:14.5px;color:#cfd4ec;line-height:1.7}
+  .rows{display:flex;flex-direction:column;gap:7px;margin:0 0 10px}
+  .row{display:flex;gap:8px;font-size:13px;line-height:1.55;align-items:flex-start}
+  .k{color:#8f95b8;flex:0 0 116px;font-size:12px;padding-top:1px}
+  .v{color:#e4e7f7;flex:1 1 auto;word-break:break-word}
+  .v.muted{color:#9aa0c4}
+  .ltr{direction:ltr;unicode-bidi:isolate;text-align:right;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+  .note{
+    font-size:12.5px;color:#b8bede;background:rgba(139,107,255,.09);
+    border-radius:11px;padding:8px 10px;margin:0 0 10px;line-height:1.65;
+    border:1px solid rgba(139,107,255,.16);
+  }
+  .pw{
+    font-size:12.5px;color:#9aa0c4;display:flex;align-items:center;gap:6px;flex-wrap:wrap;
+    margin:0 0 11px;
+  }
+  .pw .ico{font-size:12px;opacity:.85}
+  .vname{color:#c8ccf0;unicode-bidi:isolate}
+  .acts{display:flex;gap:8px}
+  .btn{
+    display:block;text-align:center;text-decoration:none;
+    min-height:44px;line-height:42px;
+    border-radius:13px;font-size:14px;font-weight:700;color:#e6e9ff;
+    background:linear-gradient(180deg,rgba(139,107,255,.26),rgba(34,211,238,.12));
+    border:1px solid rgba(139,107,255,.45);
+    flex:1 1 auto;font-family:inherit;cursor:pointer;padding:0;width:100%;
+  }
+  .acts .btn{width:auto}
+  .vbtns .btn{width:auto;flex:1 1 0}
+  .btn:active{background:rgba(139,107,255,.35)}
+  .btn.ghost{
+    background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.16);
+    color:#cfd4ec;flex:0 0 auto;padding:0 16px;
+  }
+  .btn.ghost:active{background:rgba(255,255,255,.11)}
+  .cp{
+    flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:34px;height:30px;margin-top:-3px;padding:0;border-radius:9px;
+    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);
+    color:#b9bfe2;cursor:pointer;font-family:inherit;
+  }
+  .cp svg{width:14px;height:14px;display:block}
+  .cp:active{background:rgba(139,107,255,.35)}
+  .cp.done{background:rgba(78,227,154,.18);border-color:rgba(78,227,154,.5);color:#7dffbe}
+  /* ---- الخزنة ---- */
+  .vault{border-color:rgba(255,204,102,.22);background:rgba(255,204,102,.045)}
+  .vtitle{font-size:15px;font-weight:800;color:#ffe6bd;margin:0 0 6px}
+  .vhint{font-size:12.5px;color:#b8bede;line-height:1.75;margin:0 0 11px}
+  .vwarn{
+    font-size:12px;color:#ffd98a;background:rgba(255,204,102,.10);
+    border:1px solid rgba(255,204,102,.28);border-radius:11px;
+    padding:8px 10px;margin:0 0 12px;line-height:1.7;
+  }
+  .vin{
+    width:100%;min-height:44px;margin:0 0 9px;padding:10px 12px;
+    border-radius:12px;border:1px solid rgba(255,255,255,.16);
+    background:rgba(0,0,0,.32);color:#f2f3ff;font-size:15px;font-family:inherit;
+  }
+  .vin:focus{outline:none;border-color:rgba(139,107,255,.7);background:rgba(0,0,0,.45)}
+  .vin::placeholder{color:#767ca0}
+  .verr{font-size:12px;color:#ff9d9d;margin:0 0 9px;min-height:0}
+  .vbtns{display:flex;gap:8px;flex-wrap:wrap}
+  .vbtns .btn{flex:1 1 auto}
+  .ventry{
+    border:1px solid rgba(255,255,255,.10);border-radius:13px;
+    padding:10px 11px;margin:0 0 8px;background:rgba(0,0,0,.22);
+  }
+  .vsite{font-size:14px;font-weight:800;color:#fff;margin:0 0 2px;word-break:break-word}
+  .vuser{font-size:12px;color:#9aa0c4;margin:0 0 7px;word-break:break-all;direction:ltr;unicode-bidi:isolate;text-align:right}
+  .vpass{display:flex;align-items:center;gap:7px}
+  .vpass code{
+    flex:1 1 auto;font-size:13px;color:#c8ccf0;background:rgba(255,255,255,.06);
+    border-radius:9px;padding:7px 10px;direction:ltr;unicode-bidi:isolate;text-align:right;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow:hidden;
+    text-overflow:ellipsis;white-space:nowrap;min-width:0;
+  }
+  .mini{
+    flex:0 0 auto;min-height:34px;padding:0 11px;border-radius:9px;
+    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);
+    color:#cfd4ec;font-size:12px;font-family:inherit;cursor:pointer;
+  }
+  .mini:active{background:rgba(139,107,255,.35)}
+  .mini.done{background:rgba(78,227,154,.18);border-color:rgba(78,227,154,.5);color:#7dffbe}
+  .mini.del{color:#ff9d9d;border-color:rgba(255,110,110,.3)}
+  .legend{
+    margin:26px 0 0;padding:12px 14px;border-radius:14px;
+    background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);
+    font-size:12.5px;color:#a8aed2;line-height:2;
+  }
+  .legend .chip{margin-left:6px}
+  footer{margin:22px 0 0;text-align:center;font-size:11.5px;color:#767ca0;line-height:1.9}
+  @media (max-width:400px){
+    h1{font-size:23px} .k{flex:0 0 100px} .site{font-size:16.5px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+  }
+</style>
+<meta name="description" content="لوحة متابعة الحسابات والاشتراكات والمدفوعات في مكان واحد.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="لوحة حساباتي · فريد">
+<meta property="og:description" content="لوحة متابعة الحسابات والاشتراكات والمدفوعات في مكان واحد.">
+<meta property="og:url" content="https://faridmamlaka45.github.io/accounts/">
+<meta property="og:site_name" content="لوحة حساباتي">
+<meta property="og:image" content="https://faridmamlaka45.github.io/accounts/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="لوحة حساباتي · فريد">
+<meta name="twitter:description" content="لوحة متابعة الحسابات والاشتراكات والمدفوعات في مكان واحد.">
+<meta name="twitter:image" content="https://faridmamlaka45.github.io/accounts/og.png">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="kicker" id="kicker"></p>
+    <h1 id="title"></h1>
+    <p class="sub" id="sub"></p>
+    <div class="srcbar" id="srcbar"><span class="dot"></span><span id="srctext">بيتحمّل…</span></div>
+  </header>
+
+  <div class="notice" id="notice" hidden></div>
+  <div class="stats" id="stats"></div>
+  <div id="sections"></div>
+
+  <section id="vault-sec">
+    <div class="shead">
+      <h2>الخزنة</h2>
+      <span class="count" id="vcount" hidden>0</span>
+    </div>
+    <p class="ssub">باسوردات بتحطها إنت بنفسك. بتتشفّر على جهازك بالـPIN، ومحدش يقراها غيرك.</p>
+    <div class="card vault" id="vaultbox"></div>
+  </section>
+
+  <div class="legend" id="legend"></div>
+  <footer id="footer"></footer>
+</div>
+
+<script type="application/json" id="embedded-data">{"app":{"title":"لوحة حساباتي","owner":"فريد","kicker":"Farid · Accounts Map","updated":"31 ديسمبر 2026","notice":"مفيش أي باسورد في الملف ده ولا في التطبيق. اللي مكتوب عليه «الباسورد في الفولت بتاعك» الباسورد بتاعه في فولت Instinct. وفيه تحت قسم «الخزنة» بتقفلها بـPIN وبيتشغّل على جهازك إنت، تحط فيه اللي إنت عايزه.","footer":"اللينكات بس هي اللي محتاجة إنترنت. البيانات بتتحدّث لوحدها من ملف data.json أول ما تفتح التطبيق. اللي مكتوب «غير مؤكد» مش تخمين، دي حاجة لسه ما اتأكدتش."},"statuses":{"live":{"label":"شغال","hint":"الحساب مفتوح وجاهز"},"act":{"label":"مستني تفعيل","hint":"اتسجل بس المنصة لسه بتراجعه"},"step":{"label":"مستني خطوة منك","hint":"واقف على حاجة تتعمل بإيدك"},"stop":{"label":"متوقف","hint":"متوقف"},"unk":{"label":"غير مؤكد","hint":"محتاج نتأكد منه قبل ما نعتمد عليه"}},"sections":[{"title":"مهام ودفع بالقطعة","sub":"شغل مدفوع بالمهمة: تدريب موديلات ذكاء اصطناعي، تقييم بيانات، ومهام صغيرة.","items":[{"name":"Mindrift","status":"stop","pays":"تدريب ومراجعة موديلات ذكاء اصطناعي، مهام صور ونصوص مدفوعة بالمهمة.","payout":"Payoneer أو Tipalti/بايبال · الدفع يوم 5 و20 من الشهر · الحد الأدنى حسب المزوّد","email":"faridmamlaka45@gmail.com","login":"الدخول بحساب GitHub","url":"https://mindrift.ai","note":"الحساب اتوقف بسبب نشاط مشتبه فيه، فمفيش شغل منه دلوقتي. متعتمدش عليه في خطة الدخل.","vault":true},{"name":"Appen Experts","status":"step","pays":"مهام تدريب AI وتقييم بيانات وصوت، مدفوعة بالمهمة أو بالساعة.","payout":"Payoneer أو تحويل بنك محلي أو AirTM أو SWIFT أو بايبال أو جيفت كارد · الحد الأدنى غير مؤكد","email":"faridmamlaka45@gmail.com","url":"https://experts.appen.com","note":"الحساب متأكد والإيميل متفعل. واقف على خطوة 2 من 3 في الأونبوردنق.","vault":true,"work":"مفيش شغل متاح ليه دلوقتي"},{"name":"Clickworker","status":"step","pays":"مهام صغيرة: كتابة قصيرة، تصنيف، تسجيلات صوتية، مسح صور.","payout":"بايبال من 10 يورو · Payoneer من 20 يورو · تحويل بنكي من 20 يورو","email":"faridmamlaka45@gmail.com","url":"https://workplace.clickworker.com","note":"الحساب قديم وموجود على نفس الإيميل، بس عمره ما اتفعل. محتاج إعادة تعيين باسورد.","vault":true},{"name":"Microworkers","status":"live","pays":"مهام صغيرة مدفوعة بالسنت: تسجيل، تحقق بيانات، متابعة، اختبار مواقع.","payout":"سحب لمصر (محفظة أو بنك محلي) · من 10 دولار","email":"faridmamlaka45@gmail.com","url":"https://www.microworkers.com","note":"اتفتح واتفعل النهاردة الساعة 1:19 م، وإيميل الترحيب وصل.","vault":true},{"name":"OneForma","status":"unk","pays":"مهام ترجمة وتقييم بيانات وتسجيل صوت لشركات AI.","payout":"Payoneer أو بايبال أو Tipalti · الحد الأدنى غير مؤكد","email":"faridmamlaka45@gmail.com","url":"https://my.oneforma.com","note":"التسجيل اتحاول النهاردة واتوقف على كابتشا (hCaptcha). مش متأكد إن الحساب اتفتح.","vault":true},{"name":"SproutGigs","status":"unk","pays":"مهام صغيرة ومهام سوشيال ميديا (متابعة، لايك، تعليق) بالسنت.","payout":"غير مؤكد","email":"faridmamlaka45@gmail.com","url":"https://sproutgigs.com","note":"الفورم اتعبى بس التسجيل ما كملش، واقف عند اختيار الدولة.","vault":true},{"name":"Mercor","status":"unk","pays":"شغل خبراء ومقابلات مدفوعة بالساعة أو بالمشروع، بترشيح ذكاء اصطناعي.","payout":"تحويل بالدولار أسبوعي (Stripe/Wise) · مصر مدعومة للدفع · الحد غير مؤكد","email":"غير مؤكد","url":"https://work.mercor.com","note":"محاولة تسجيل النهاردة ما كملتش، ومفيش حساب مؤكد لسه."}]},{"title":"CPA","sub":"شبكات بتدفع عمولة لما حد يكمّل عرض: تسجيل، تحميل تطبيق، أو شراء.","items":[{"name":"MyLead","status":"live","pays":"عمولة على كل زائر يكمّل عرض أو تسجيل أو شراء من غير ما يدفع هو.","payout":"من 20 دولار · Payoneer أو بايبال أو Skrill أو تحويل أو كريبتو · الدفع عند الطلب","email":"faridmamlaka45@gmail.com","url":"https://mylead.global","note":"الحساب اتفعل وشغال. أقل حد سحب في المجموعة (20 دولار).","vault":true},{"name":"OGAds","status":"step","pays":"عمولة على تحميل تطبيقات وعروض محتوى مقفول (content locking)","payout":"من 50 دولار · Net-7 · Payoneer (فيه رسوم 6 دولار) أو بايبال أو تحويل أو كريبتو","email":"faridmamlaka45@gmail.com","url":"https://members.ogads.com","note":"محتاج إعادة تعيين كابتشا (captcha reset) بإيدك عشان الحساب يكمّل.","vault":true},{"name":"CPAGrip","status":"unk","pays":"عمولة على عروض وألعاب وإيميل وzip submits من زوار أمريكا وأوروبا.","payout":"من 50 دولار · Net-30 · بايبال أو Payoneer أو تحويل","email":"لسه مفيش حساب","url":"https://www.cpagrip.com","note":"مفيش حساب متسجل في الفولت. الشبكة بتقبل أو بترفض من غير سبب."}]},{"title":"أفلييت","sub":"عمولة على بيع منتج أو خدمة عن طريق لينك أو كود بتاعك.","items":[{"name":"ClickBank","status":"live","pays":"عمولة على بيع منتجات رقمية (كورسات وبرامج) للجمهور الأجنبي.","payout":"من 10 دولار (الافتراضي 100 دولار) + 5 دولار رسوم · Payoneer أو شيك أو تحويل · أول دفعة بعد 5 مبيعات + أسبوعين","email":"faridmamlaka45@gmail.com","url":"https://www.clickbank.com","note":"الحساب اتفتح واتسجل دخول النهاردة. ناقص nickname الأفلييت وطريقة الدفع.","vault":true},{"name":"Admitad","status":"step","pays":"عمولة على بيع أو تسجيل من متاجر وبراندات عالمية.","payout":"من 30 دولار · Payoneer أو تحويل بنكي","email":"لسه مفيش حساب","url":"https://www.admitad.com","note":"لازم تضيف «مساحة إعلانية» (موقع أو قناة) وتوثق إنها ملكك قبل ما تاخد أي لينك."},{"name":"ArabClicks","status":"unk","pays":"عمولة على عروض نون وبراندات في الشرق الأوسط.","payout":"بايبال أو تحويل مباشر أو واير · مفيش Payoneer · الحد غير مؤكد","email":"لسه مفيش حساب","url":"https://www.arabclicks.com","note":"لسه مفتحش. الدفع مش عبر Payoneer، فلازم طريق تاني يوصّل لمصر."}]},{"title":"عروض وإعلانات","sub":"برامج عروض المتاجر: بتاخد عمولة على أي حد يشتري من لينكك.","items":[{"name":"Amazon.eg Associates","status":"step","pays":"عمولة من 2% لـ14% على أي حاجة تتشترى من أمازون مصر من لينكك.","payout":"تحويل بنكي بالمصري من 200 جنيه · بعد حوالي 60 يوم من قفل الشهر","email":"لسه مفيش حساب","url":"https://affiliate-program.amazon.eg","note":"القبول محتاج صفحة أو قناة عليها 10 بوستات و500 متابع حقيقي (بروفايل شخصي مش مقبول)، وبعدين 3 مبيعات في 180 يوم."},{"name":"Jumia JForce","status":"step","pays":"عمولة لحد 7% على طلبات جوميا اللي تيجي من لينكك.","payout":"حساب بنكي أو محفظة موبايل · شهري · الحد الأدنى غير معلن","email":"غير مؤكد","url":"https://jforce.jumia.com.eg/","note":"التسجيل بيطلب رقم البطاقة الوطنية والمحافظة، ودي خطوة تتعمل بإيدك."}]},{"title":"حسابات الدفع","sub":"الطرق اللي الفلوس بتوصل بيها من المنصات لمصر.","items":[{"name":"PayPal","status":"live","pays":"مش بيدفع لوحده، ده الحساب اللي منصات كتير بتحوّل عليه.","payout":"استقبال في مصر محتاج فيزا مؤكدة أو بنك أمريكي · الرصيد بيتحول تلقائي شهري للفيزا","email":"غير مؤكد","url":"https://www.paypal.com","note":"ده حسابك إنت من قبل كده. مش مسجل في الفولت، فالباسورد عندك."},{"name":"Payoneer","status":"step","pays":"مش بيدفع لوحده، ده الطريق اللي بياخد فلوس المنصات ويحوّلها بنك مصري بالدولار.","payout":"تحويل لحساب بنك مصري بالدولار · الحد الأدنى غير مؤكد","email":"لسه مفيش حساب","url":"https://www.payoneer.com","note":"لسه مش متعمل، ومحتاج البطاقة الوطنية وصورة شخصية. من غيره معظم المنصات فوق مش هتقدر تدفع."}]},{"title":"فريلانس","sub":"مشاريع بعروض وأسعار: برمجة، تصميم، كتابة، إدخال بيانات.","items":[{"name":"مستقل (Mostaql)","status":"step","pays":"مشاريع برمجة وتصميم وكتابة، بتقدم عرض وسعر والعميل يختار.","payout":"تحويل بنكي · عمولة 15% · الحد الأدنى غير مؤكد","email":"faridmamlaka45@gmail.com","login":"farid_mamlak","url":"https://mostaql.com","note":"واقف على التوثيق: صور البطاقة وسيلفي معاها (خطوة بإيدك)، وبعدها امتحان أساسيات أقدر أعمله أنا.","vault":true},{"name":"خمسات (Khamsat)","status":"step","pays":"خدمات مصغّرة تبيعها بسعر ثابت من 5 دولار، نفس حساب حسوب.","payout":"بايبال من 25 دولار أو بنك من 250 دولار · عمولة 20% · الرصيد بيتعلق 14 يوم عمل","email":"faridmamlaka45@gmail.com","login":"farid_mamlak","url":"https://khamsat.com","note":"نفس حساب مستقل بالظبط، ونفس وقفة التوثيق والاختبار.","vault":true},{"name":"الحريفة (Elharefa)","status":"step","pays":"موقع عمل حر مصري: مشاريع ووظائف عن بعد للشركات في مصر.","payout":"غير مؤكد","email":"faridmamlaka45@gmail.com","url":"https://www.elharefa.com/ar","note":"مستني موافقة البروفايل. لحد ما يتوافق على البروفايل مش هيوصله مشاريع."},{"name":"نفذلي (Nafezly)","status":"live","pays":"منصة عمل حر عربية: بتنشر مشروع وتستقبل عروض من مستقلين، أو تشتغل إنت على مشاريع.","payout":"سحب على محفظة موبايل · الحد الأدنى غير مؤكد","email":"faridmamlaka45@gmail.com","url":"https://nafezly.com/","note":"الحساب شغال."},{"name":"أموالي (amwaly)","status":"live","pays":"منصة ناشرين: بتكتب مقالات وبتاخد دخل من مشاهدات وقراءة المحتوى.","payout":"سحب على محفظة موبايل · الحد الأدنى غير مؤكد","email":"faridmamlaka45@gmail.com","url":"https://www.amwaly.com/","note":"الحساب شغال."}]}]}</script>
+<script>
+/* ============ الخزنة: تشفير على الجهاز ============ */
+var Vault = (function () {
+  "use strict";
+  var KEY = "farid_vault_v1";
+  var ITER = 210000;
+
+  function hasCrypto() {
+    return !!(window.crypto && window.crypto.subtle && window.crypto.getRandomValues);
+  }
+
+  function toB64(buf) {
+    var b = new Uint8Array(buf), s = "";
+    for (var i = 0; i < b.length; i++) s += String.fromCharCode(b[i]);
+    return btoa(s);
+  }
+  function fromB64(str) {
+    var bin = atob(str), u = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+    return u;
+  }
+
+  function derive(pin, salt, iter) {
+    var enc = new TextEncoder();
+    return crypto.subtle.importKey("raw", enc.encode(pin), "PBKDF2", false, ["deriveKey"])
+      .then(function (km) {
+        return crypto.subtle.deriveKey(
+          { name: "PBKDF2", salt: salt, iterations: iter, hash: "SHA-256" },
+          km, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]
+        );
+      });
+  }
+
+  function pack(pin, obj) {
+    if (!hasCrypto()) return Promise.reject(new Error("nocrypto"));
+    var salt = crypto.getRandomValues(new Uint8Array(16));
+    var iv = crypto.getRandomValues(new Uint8Array(12));
+    var data = new TextEncoder().encode(JSON.stringify(obj));
+    return derive(pin, salt, ITER).then(function (k) {
+      return crypto.subtle.encrypt({ name: "AES-GCM", iv: iv }, k, data);
+    }).then(function (ct) {
+      return JSON.stringify({
+        v: 1, iter: ITER, salt: toB64(salt), iv: toB64(iv), ct: toB64(ct)
+      });
+    });
+  }
+
+  function unpack(pin, blobStr) {
+    if (!hasCrypto()) return Promise.reject(new Error("nocrypto"));
+    var blob = JSON.parse(blobStr);
+    if (!blob || !blob.ct || !blob.salt || !blob.iv) return Promise.reject(new Error("badblob"));
+    return derive(pin, fromB64(blob.salt), blob.iter || ITER).then(function (k) {
+      return crypto.subtle.decrypt(
+        { name: "AES-GCM", iv: fromB64(blob.iv) }, k, fromB64(blob.ct)
+      );
+    }).then(function (buf) {
+      return JSON.parse(new TextDecoder().decode(buf));
+    });
+  }
+
+  function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function write(s) { try { localStorage.setItem(KEY, s); return true; } catch (e) { return false; } }
+  function wipe() { try { localStorage.removeItem(KEY); } catch (e) {} }
+
+  return { hasCrypto: hasCrypto, pack: pack, unpack: unpack, read: read, write: write, wipe: wipe };
+})();
+if (typeof window !== "undefined") window.__vault = Vault;
+</script>
+<script>
+(function () {
+  "use strict";
+
+  var DATA_URL = "./data.json";
+  var CACHE_KEY = "farid_accounts_v1";
+  var IDLE_LOCK_MS = 5 * 60 * 1000;
+
+  function $(id) { return document.getElementById(id); }
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined && text !== null) n.textContent = text;
+    return n;
+  }
+  function parseJSON(s) { try { return JSON.parse(s); } catch (e) { return null; } }
+
+  function readCache() {
+    try { var s = localStorage.getItem(CACHE_KEY); return s ? parseJSON(s) : null; }
+    catch (e) { return null; }
+  }
+  function writeCache(d) {
+    try { localStorage.setItem(CACHE_KEY, JSON.stringify(d)); } catch (e) {}
+  }
+
+  var COPY_ICON =
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" ' +
+    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+    '<rect x="9" y="9" width="12" height="12" rx="2"/>' +
+    '<path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>';
+
+  function flash(node) {
+    node.classList.add("done");
+    setTimeout(function () { node.classList.remove("done"); }, 1300);
+  }
+
+  function copyText(text, btn) {
+    function ok() { flash(btn); }
+    function fallback() {
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.top = "-1000px";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        var done = document.execCommand("copy");
+        document.body.removeChild(ta);
+        if (done) ok();
+      } catch (e) {}
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(ok, fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  function copyBtn(value, label) {
+    var b = el("button", "cp");
+    b.type = "button";
+    b.innerHTML = COPY_ICON;
+    b.setAttribute("aria-label", label || "انسخ");
+    b.setAttribute("title", "انسخ");
+    b.addEventListener("click", function () { copyText(value, b); });
+    return b;
+  }
+
+  function statusOf(data, key) {
+    var map = data.statuses || {};
+    var s = map[key];
+    if (!s) return { label: key || "—", cls: "c-unk", tone: "c-unk-t" };
+    return { label: s.label || key, cls: "c-" + key, tone: "c-" + key + "-t" };
+  }
+
+  function isLtr(v) { return !!(v && /@|^https?:/.test(v)); }
+
+  function row(k, v, copyable, label, muted) {
+    var r = el("div", "row");
+    r.appendChild(el("span", "k", k));
+    r.appendChild(el("span", "v" + (isLtr(v) ? " ltr" : "") + (muted ? " muted" : ""), v));
+    if (copyable) r.appendChild(copyBtn(v, label));
+    return r;
+  }
+
+  function usernameOf(it) {
+    if (it.login) {
+      if (it.email && it.login === it.email) return { v: "نفس الإيميل", muted: true, copy: it.email };
+      return { v: it.login, muted: false, copy: it.login };
+    }
+    if (it.email && it.email.indexOf("@") > -1) return { v: "نفس الإيميل", muted: true, copy: it.email };
+    return { v: "—", muted: true, copy: null };
+  }
+
+  function card(data, it, sectionTitle) {
+    var a = el("article", "card");
+    a.appendChild(el("div", "crumb", "قسم · " + (sectionTitle || "")));
+
+    var top = el("div", "top");
+    top.appendChild(el("h3", "site", it.name || "—"));
+    var st = statusOf(data, it.status);
+    top.appendChild(el("span", "chip " + st.cls, st.label));
+    a.appendChild(top);
+
+    if (it.pays) a.appendChild(el("p", "pays", it.pays));
+
+    var rows = el("div", "rows");
+    var un = usernameOf(it);
+    rows.appendChild(row("اسم المستخدم", un.v, !!un.copy, "انسخ اسم المستخدم", un.muted));
+    if (it.email) {
+      rows.appendChild(row("إيميل التسجيل", it.email, it.email.indexOf("@") > -1, "انسخ الإيميل"));
+    }
+    if (it.payout) rows.appendChild(row("طريقة الدفع والحد الأدنى", it.payout, false));
+    if (it.work) rows.appendChild(row("الشغل المتاح", it.work, false));
+    a.appendChild(rows);
+
+    if (it.note) a.appendChild(el("div", "note", it.note));
+
+    if (it.vault) {
+      var pw = el("div", "pw");
+      pw.appendChild(el("span", "ico", "🔒"));
+      pw.appendChild(document.createTextNode("الباسورد في الفولت بتاعك"));
+      a.appendChild(pw);
+    }
+
+    var acts = el("div", "acts");
+    if (it.url) {
+      var open = el("a", "btn", "افتح الموقع ↗");
+      open.href = it.url;
+      open.target = "_blank";
+      open.rel = "noopener noreferrer";
+      acts.appendChild(open);
+      var cp = el("button", "btn ghost", "انسخ اللينك");
+      cp.type = "button";
+      cp.addEventListener("click", function () { copyText(it.url, cp); });
+      acts.appendChild(cp);
+    } else {
+      acts.appendChild(el("span", "btn ghost", "مفيش لينك"));
+    }
+    a.appendChild(acts);
+    return a;
+  }
+
+  function render(data) {
+    var app = data.app || {};
+    var sections = data.sections || [];
+
+    document.title = (app.title || "حساباتي") + (app.owner ? " · " + app.owner : "");
+    $("kicker").textContent = app.kicker || "";
+    $("title").textContent = app.title || "حساباتي";
+
+    var total = 0;
+    for (var i = 0; i < sections.length; i++) total += (sections[i].items || []).length;
+    $("sub").textContent = total + " حساب ومنصة" + (app.updated ? " · اتحدّثت " + app.updated : "");
+
+    if (app.notice) { $("notice").textContent = app.notice; $("notice").hidden = false; }
+    else { $("notice").hidden = true; }
+
+    var counts = {}, keys = Object.keys(data.statuses || {});
+    for (var j = 0; j < keys.length; j++) counts[keys[j]] = 0;
+    for (var s = 0; s < sections.length; s++) {
+      var items = sections[s].items || [];
+      for (var t = 0; t < items.length; t++) {
+        var kk = items[t].status;
+        counts[kk] = (counts[kk] || 0) + 1;
+      }
+    }
+    var stats = $("stats");
+    stats.textContent = "";
+    var shown = keys.filter(function (k) { return counts[k] > 0; });
+    if (shown.length) stats.style.gridTemplateColumns = "repeat(" + Math.min(shown.length, 4) + ",1fr)";
+    shown.forEach(function (k) {
+      var box = el("div", "stat");
+      var st = statusOf(data, k);
+      box.appendChild(el("b", "n " + st.tone, String(counts[k])));
+      box.appendChild(el("span", null, st.label));
+      stats.appendChild(box);
+    });
+
+    var host = $("sections");
+    host.textContent = "";
+    sections.forEach(function (sec) {
+      var node = el("section");
+      var head = el("div", "shead");
+      head.appendChild(el("h2", null, sec.title || ""));
+      head.appendChild(el("span", "count", String((sec.items || []).length)));
+      node.appendChild(head);
+      if (sec.sub) node.appendChild(el("p", "ssub", sec.sub));
+      (sec.items || []).forEach(function (it) { node.appendChild(card(data, it, sec.title)); });
+      host.appendChild(node);
+    });
+
+    var legend = $("legend");
+    legend.textContent = "";
+    keys.forEach(function (k) {
+      var st = statusOf(data, k);
+      var line = el("div");
+      line.appendChild(el("span", "chip " + st.cls, st.label));
+      var hint = (data.statuses[k] && data.statuses[k].hint) || "";
+      line.appendChild(document.createTextNode(" " + hint));
+      legend.appendChild(line);
+    });
+
+    $("footer").textContent = app.footer || "";
+  }
+
+  function setSource(mode, text) {
+    var bar = $("srcbar");
+    bar.className = "srcbar" + (mode === "ok" ? " ok" : mode === "off" ? " off" : "");
+    $("srctext").textContent = text;
+  }
+
+  /* ---------------- الخزنة: الواجهة ---------------- */
+  var vaultEntries = null;   // مصفوفة لما تكون مفتوحة، null لما تكون مقفولة
+  var vaultPin = null;       // الـPIN في الذاكرة بس أثناء ما تكون مفتوحة
+  var idleTimer = null;
+
+  function vaultError(msg) {
+    var box = $("verr");
+    if (box) box.textContent = msg || "";
+  }
+
+  function lockVault(note) {
+    vaultEntries = null;
+    vaultPin = null;
+    if (idleTimer) { clearTimeout(idleTimer); idleTimer = null; }
+    renderVault(note);
+  }
+
+  function armIdle() {
+    if (idleTimer) clearTimeout(idleTimer);
+    if (!vaultEntries) return;
+    idleTimer = setTimeout(function () {
+      lockVault("الخزنة اتقفلت لوحدها بعد 5 دقايق سكون.");
+    }, IDLE_LOCK_MS);
+  }
+
+  function saveVault() {
+    if (!vaultPin) return Promise.reject(new Error("locked"));
+    return Vault.pack(vaultPin, { items: vaultEntries }).then(function (blob) {
+      if (!Vault.write(blob)) throw new Error("storage");
+      armIdle();
+    });
+  }
+
+  function renderVault(note) {
+    var box = $("vaultbox");
+    var badge = $("vcount");
+    box.textContent = "";
+    vaultError("");
+
+    if (!Vault.hasCrypto()) {
+      if (badge) badge.hidden = true;
+      box.appendChild(el("p", "vtitle", "الخزنة مش شغالة هنا"));
+      box.appendChild(el("p", "vhint",
+        "المتصفح بيمنع التشفير لما التطبيق يفتح كملف على الجهاز. افتحه من اللينك (https) عشان الخزنة تشتغل. باقي التطبيق شغال عادي."));
+      return;
+    }
+
+    var blob = Vault.read();
+
+    /* --- أول مرة: اختيار PIN --- */
+    if (!blob) {
+      if (badge) badge.hidden = true;
+      box.appendChild(el("p", "vtitle", "اقفل الخزنة بـ PIN"));
+      box.appendChild(el("p", "vhint",
+        "اختار PIN من 6 أرقام على الأقل. الباسوردات بتتشفّر على جهازك بمفتاح بيطلع من الـPIN ده، ومحدش يقدر يقراها — لا إحنا ولا السيرفر."));
+      var w1 = el("div", "vwarn");
+      w1.textContent = "لو نسيت الـPIN مفيش طريقة نرجّعه. مفيش زرار «نسيت الباسورد»، والبيانات بتضيع معاه.";
+      box.appendChild(w1);
+
+      var p1 = el("input", "vin");
+      p1.type = "password"; p1.id = "vpin1"; p1.placeholder = "PIN جديد";
+      p1.setAttribute("inputmode", "numeric");
+      p1.setAttribute("autocomplete", "new-password");
+      var p2 = el("input", "vin");
+      p2.type = "password"; p2.id = "vpin2"; p2.placeholder = "كرر الـPIN";
+      p2.setAttribute("inputmode", "numeric");
+      p2.setAttribute("autocomplete", "new-password");
+      box.appendChild(p1);
+      box.appendChild(p2);
+      var e0 = el("div", "verr"); e0.id = "verr"; box.appendChild(e0);
+
+      var b = el("button", "btn", "اقفل الخزنة");
+      b.type = "button";
+      b.addEventListener("click", function () {
+        var a = $("vpin1").value, c = $("vpin2").value;
+        if (a.length < 6) return vaultError("الـPIN لازم 6 أرقام على الأقل.");
+        if (a !== c) return vaultError("الـPINين مش زي بعض.");
+        vaultPin = a;
+        vaultEntries = [];
+        saveVault().then(function () {
+          lockVault("الخزنة اتقفلت. افتحها بالـPIN اللي اخترته.");
+        }).catch(function () { vaultError("مش قادر أحفظ على الجهاز ده."); });
+      });
+      box.appendChild(b);
+      return;
+    }
+
+    /* --- مقفولة --- */
+    if (!vaultEntries) {
+      if (badge) badge.hidden = true;
+      box.appendChild(el("p", "vtitle", "الخزنة مقفولة"));
+      box.appendChild(el("p", "vhint", "اكتب الـPIN اللي اخترته عشان تفتح الباسوردات."));
+      if (note) box.appendChild(el("div", "vwarn", note));
+
+      var pin = el("input", "vin");
+      pin.type = "password"; pin.id = "vpin"; pin.placeholder = "PIN";
+      pin.setAttribute("inputmode", "numeric");
+      pin.setAttribute("autocomplete", "current-password");
+      box.appendChild(pin);
+      var e1 = el("div", "verr"); e1.id = "verr"; box.appendChild(e1);
+
+      var open = el("button", "btn", "افتح الخزنة");
+      open.type = "button";
+      open.addEventListener("click", function () {
+        var p = $("vpin").value;
+        if (!p) return vaultError("اكتب الـPIN.");
+        Vault.unpack(p, blob).then(function (obj) {
+          vaultPin = p;
+          vaultEntries = (obj && obj.items) || [];
+          renderVault();
+        }).catch(function () { vaultError("الـPIN غلط."); });
+      });
+      box.appendChild(open);
+
+      var btns0 = el("div", "vbtns");
+      btns0.style.marginTop = "9px";
+      var imp = el("button", "btn ghost", "استرجاع نسخة");
+      imp.type = "button";
+      imp.addEventListener("click", function () {
+        var s = window.prompt("الصق النسخة المشفّرة اللي عملتها:");
+        if (!s) return;
+        var ok = parseJSON(s);
+        if (!ok || !ok.ct) return vaultError("النص ده مش نسخة صالحة.");
+        if (!Vault.write(s)) return vaultError("مش قادر أحفظ على الجهاز.");
+        lockVault("اترجعت النسخة. افتحها بالـPIN بتاعها.");
+      });
+      btns0.appendChild(imp);
+
+      var del = el("button", "btn ghost", "امسح الخزنة");
+      del.type = "button";
+      del.style.color = "#ff9d9d";
+      del.addEventListener("click", function () {
+        if (!window.confirm("ده بيمسح كل الباسوردات من الجهاز نهائي، ومفيش رجوع. متأكد؟")) return;
+        Vault.wipe();
+        lockVault("الخزنة اتمسحت.");
+      });
+      btns0.appendChild(del);
+      box.appendChild(btns0);
+      return;
+    }
+
+    /* --- مفتوحة --- */
+    if (badge) { badge.hidden = vaultEntries.length === 0; badge.textContent = String(vaultEntries.length); }
+    box.appendChild(el("p", "vtitle", "الخزنة مفتوحة"));
+
+    var fs = el("input", "vin");
+    fs.type = "text"; fs.id = "vsite"; fs.placeholder = "اسم الموقع";
+    fs.setAttribute("autocomplete", "off");
+    var fu = el("input", "vin");
+    fu.type = "text"; fu.id = "vuser"; fu.placeholder = "اسم المستخدم أو الإيميل";
+    fu.setAttribute("autocomplete", "off");
+    fu.setAttribute("dir", "ltr");
+    var fp = el("input", "vin");
+    fp.type = "text"; fp.id = "vpass"; fp.placeholder = "الباسورد";
+    fp.setAttribute("autocomplete", "off");
+    fp.setAttribute("dir", "ltr");
+    box.appendChild(fs); box.appendChild(fu); box.appendChild(fp);
+    var e2 = el("div", "verr"); e2.id = "verr"; box.appendChild(e2);
+
+    var add = el("button", "btn", "أضف للخزنة");
+    add.type = "button";
+    add.addEventListener("click", function () {
+      var site = $("vsite").value.trim();
+      var user = $("vuser").value.trim();
+      var pass = $("vpass").value;
+      if (!site) return vaultError("اكتب اسم الموقع.");
+      if (!pass) return vaultError("اكتب الباسورد.");
+      vaultEntries.push({ site: site, user: user, pass: pass });
+      saveVault().then(function () { renderVault(); })
+        .catch(function () { vaultError("مش قادر أحفظ التغيير."); });
+    });
+    box.appendChild(add);
+
+    if (!vaultEntries.length) {
+      var empty = el("p", "vhint", "لسه فاضية. أي باسورد تضيفه هنا بيتشفّر ويفضل على الجهاز ده بس.");
+      empty.style.marginTop = "12px";
+      box.appendChild(empty);
+    }
+
+    vaultEntries.forEach(function (ent, idx) {
+      var item = el("div", "ventry");
+      item.style.marginTop = idx === 0 ? "14px" : "0";
+      item.appendChild(el("p", "vsite", ent.site || "—"));
+      if (ent.user) item.appendChild(el("p", "vuser", ent.user));
+
+      var line = el("div", "vpass");
+      var code = el("code", null, "••••••••");
+      code.setAttribute("data-shown", "0");
+      line.appendChild(code);
+
+      var show = el("button", "mini", "إظهار");
+      show.type = "button";
+      show.addEventListener("click", function () {
+        var on = code.getAttribute("data-shown") === "1";
+        code.textContent = on ? "••••••••" : ent.pass;
+        code.setAttribute("data-shown", on ? "0" : "1");
+        show.textContent = on ? "إظهار" : "إخفاء";
+      });
+      line.appendChild(show);
+
+      var cpb = el("button", "mini", "انسخ");
+      cpb.type = "button";
+      cpb.addEventListener("click", function () { copyText(ent.pass, cpb); });
+      line.appendChild(cpb);
+
+      var dl = el("button", "mini del", "امسح");
+      dl.type = "button";
+      dl.addEventListener("click", function () {
+        if (!window.confirm("تمسح باسورد " + (ent.site || "") + "؟")) return;
+        vaultEntries.splice(idx, 1);
+        saveVault().then(function () { renderVault(); })
+          .catch(function () { vaultError("مش قادر أحفظ التغيير."); });
+      });
+      line.appendChild(dl);
+
+      item.appendChild(line);
+      box.appendChild(item);
+    });
+
+    var btns = el("div", "vbtns");
+    btns.style.marginTop = "12px";
+
+    var lockBtn = el("button", "btn ghost", "اقفل");
+    lockBtn.type = "button";
+    lockBtn.addEventListener("click", function () { lockVault("الخزنة اتقفلت."); });
+    btns.appendChild(lockBtn);
+
+    var bk = el("button", "btn ghost", "نسخة احتياطية");
+    bk.type = "button";
+    bk.addEventListener("click", function () {
+      var b = Vault.read();
+      if (b) copyText(b, bk);
+    });
+    btns.appendChild(bk);
+
+    box.appendChild(btns);
+    armIdle();
+  }
+
+  /* ---------------- تشغيل ---------------- */
+  var embedded = parseJSON(document.getElementById("embedded-data").textContent) || { sections: [] };
+  var cached = readCache();
+  render(cached || embedded);
+  setSource(cached ? "off" : "none",
+    cached ? "آخر نسخة محفوظة على الجهاز" : "نسخة مدمجة في التطبيق");
+  renderVault();
+
+  var url = DATA_URL + (DATA_URL.indexOf("?") > -1 ? "&" : "?") + "t=" + Date.now();
+  var ctrl = window.AbortController ? new AbortController() : null;
+  var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 6000);
+  var gotResponse = false;
+
+  fetch(url, { cache: "no-store", signal: ctrl ? ctrl.signal : undefined })
+    .then(function (r) {
+      gotResponse = true;
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.text();
+    })
+    .then(function (txt) {
+      var fresh = parseJSON(txt);
+      if (!fresh || !fresh.sections) { gotResponse = true; throw new Error("bad json"); }
+      clearTimeout(timer);
+      render(fresh);
+      writeCache(fresh);
+      setSource("ok", "البيانات لايف من data.json");
+    })
+    .catch(function () {
+      clearTimeout(timer);
+      setSource("off", gotResponse
+        ? "ملف البيانات فيه خطأ — بتشوف آخر نسخة صحيحة"
+        : "مفيش اتصال — بتشوف آخر نسخة محفوظة");
+    });
+})();
+</script>
+</body>
+</html>
